@@ -13,3 +13,9 @@
 
 ### Changed
 - Moved the seismic-parameter uncertainty calculations to `scaling.py`.
+
+## v1.2.0 — 2026-11-02
+
+### Added
+- Added configurable SIMBAD mirror selection through the package configuration.
+- Added an explicit SIMBAD query timeout to improve robustness against unresponsive servers.

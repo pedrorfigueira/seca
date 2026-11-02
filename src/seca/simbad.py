@@ -10,7 +10,21 @@ import time
 
 from astroquery.simbad import Simbad
 
-from .config import MAX_RETRIES, RETRY_DELAY
+from .config import (
+    MAX_RETRIES,
+    RETRY_DELAY,
+    SIMBAD_SERVER,
+    SIMBAD_TIMEOUT,
+)
+
+# ----------------------------------------------------------------------
+# SIMBAD configuration
+# ----------------------------------------------------------------------
+
+simbad = Simbad()
+
+simbad.server = SIMBAD_SERVER
+simbad.timeout = SIMBAD_TIMEOUT
 
 # ----------------------------------------------------------------------
 # SIMBAD identifier resolution
@@ -49,7 +63,7 @@ def get_gaia_source_id(identifier):
 
         try:
 
-            result = Simbad.query_objectids(identifier)
+            result = simbad.query_objectids(identifier)
 
             break
 
