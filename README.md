@@ -1,10 +1,11 @@
+`````
 # SECA
 
 **SECA** (Stellar Evolutionary Classification with Asteroseismology) is a lightweight Python package for classifying stars into the main sequence (MS), subgiant (SG), red giant branch (RGB), or the transition regions between these evolutionary stages using asteroseismic scaling relations.
 
 The method is described in
 
-> Figueira, Cunha and Luque (2026), *Direct classification of stellar evolutionary stages from fundamental stellar parameters*, Astronomy & Astrophysics (submitted).
+> Figueira, Cunha and Luque (2026), *Direct classification of stellar evolutionary stages from fundamental stellar parameters*, accepted for publication in *Astronomy & Astrophysics*. [arXiv:2612.35668](https://arxiv.org/abs/2612.35668).
 
 SECA requires only the stellar mass, radius and effective temperature. It computes the asteroseismic quantities
 
@@ -144,6 +145,9 @@ seca -g 123456789012345678
 
 SECA queries Gaia DR3 for the stellar mass, radius and effective temperature and then performs the classification.
 
+**Once Gaia DR4 identifiers become available through SIMBAD, SECA will be modified to use these. At present, cross-matching a DR4 identifier from a DR3 identifier or target coordinates does not provide sufficiently robust results.**
+
+
 ---
 
 # SIMBAD identifier
@@ -195,40 +199,7 @@ M   R   Teff   eM   eR   eTeff
 ```
 
 with one star per line.
-
-For example:
-
-```text
-1.10  1.20  5800
-1.35  2.70  5600
-1.50  3.10  5400
-```
-
-or, with uncertainties:
-
-```text
-1.10  1.20  5800  0.03  0.02  50
-1.35  2.70  5600  0.04  0.08  50
-1.50  3.10  5400  0.05  0.10  60
-```
-
 SECA automatically detects whether uncertainties are present and reports this interpretation to the user.
-
-For example:
-
-```text
-Detected columns:
-  M  R  Teff
-Parameter uncertainties: not provided
-````
-
-or:
-
-```text
-Detected columns:
-  M  R  Teff  eM  eR  eTeff
-Parameter uncertainties: provided
-```
 
 The resulting catalogue is written automatically with `_seca` appended to the input filename.
 
@@ -383,7 +354,7 @@ seca/
 
 If you use SECA in published work, please cite
 
-> Figueira, Cunha and Luque (2026), *Direct classification of stellar evolutionary stages from fundamental stellar parameters*, A&A.
+> Figueira, Cunha and Luque (2026), *Direct classification of stellar evolutionary stages from fundamental stellar parameters*, accepted for publication in *Astronomy & Astrophysics*. [arXiv:2612.35668](https://arxiv.org/abs/2612.35668).
 
 ---
 
@@ -391,4 +362,8 @@ If you use SECA in published work, please cite
 
 Pedro Figueira acknowledges financial support from the Severo Ochoa grant CEX2021-001131-S funded by MCIN/AEI/10.13039/501100011033. Pedro Figueira is also funded by the European Union (ERC, THIRSTEE, 101164189). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Council. Neither the European Union nor the granting authority can be held responsible for them.
 
+The non-agentic AI tool ChatGPT (OpenAI) was used to assist with English-language editing and the development and refinement of code used in this work. Its use was limited to human-directed assistance, with all AI-generated text and code reviewed, tested, and validated by the authors. The authors take full responsibility for the code and results presented.
+
 SECA depends on the open-source scientific Python ecosystem, in particular NumPy. We gratefully acknowledge the developers and maintainers of these community projects.
+
+`````
