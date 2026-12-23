@@ -1,4 +1,3 @@
-`````
 # SECA
 
 **SECA** (Stellar Evolutionary Classification with Asteroseismology) is a lightweight Python package for classifying stars into the main sequence (MS), subgiant (SG), red giant branch (RGB), or the transition regions between these evolutionary stages using asteroseismic scaling relations.
@@ -365,5 +364,3 @@ Pedro Figueira acknowledges financial support from the Severo Ochoa grant CEX202
 The non-agentic AI tool ChatGPT (OpenAI) was used to assist with English-language editing and the development and refinement of code used in this work. Its use was limited to human-directed assistance, with all AI-generated text and code reviewed, tested, and validated by the authors. The authors take full responsibility for the code and results presented.
 
 SECA depends on the open-source scientific Python ecosystem, in particular NumPy. We gratefully acknowledge the developers and maintainers of these community projects.
-
-`````
